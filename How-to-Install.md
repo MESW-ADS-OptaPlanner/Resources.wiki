@@ -12,5 +12,5 @@
 * cd examples
 * RunExamples.bat
 
-
+![Install](https://docs.optaplanner.org/6.5.0.Final/optaplanner-docs/html_single/images/Chapter-Planner_introduction/distributionZip.png)
 
